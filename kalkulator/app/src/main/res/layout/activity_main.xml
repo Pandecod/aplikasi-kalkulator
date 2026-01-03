@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#ECEFF1"
+    android:gravity="center">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Operasi Bilangan"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#263238"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Input 1 -->
+    <EditText
+        android:id="@+id/edtBilanganSatu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Bilangan Pertama"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:textColor="#000"
+        android:textSize="16sp"/>
+
+    <!-- Input 2 -->
+    <EditText
+        android:id="@+id/edtBilanganDua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan Bilangan Kedua"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="24dp"
+        android:padding="16dp"
+        android:textColor="#000"
+        android:textSize="16sp"/>
+
+    <!-- Tombol-tombol operasi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:weightSum="4">
+
+        <Button
+            android:id="@+id/btnTambah"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="➕"
+            android:textSize="24sp"
+            android:background="@drawable/btn_custom_background"
+            android:layout_marginEnd="8dp"
+            android:textColor="#000000"/>
+
+        <Button
+            android:id="@+id/btnKurang"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="➖"
+            android:textSize="24sp"
+            android:background="@drawable/btn_custom_background"
+            android:layout_marginEnd="8dp"
+            android:layout_marginStart="8dp"
+            android:textColor="#000000"/>
+
+        <Button
+            android:id="@+id/btnKali"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="✖️"
+            android:textSize="24sp"
+            android:background="@drawable/btn_custom_background"
+            android:layout_marginEnd="8dp"
+            android:layout_marginStart="8dp"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnBagi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:textSize="24sp"
+            android:background="@drawable/btn_custom_background"
+            android:layout_marginStart="8dp"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+</LinearLayout>
